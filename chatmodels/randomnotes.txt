@@ -1,0 +1,3 @@
+System Message-> Used to define how AI will react in the whole convo
+AI Message->message from AI
+Human Message-> message from Human
